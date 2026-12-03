@@ -3,7 +3,7 @@
 </div>
 
 #### 🌐 Socials:
-[![Website](https://img.shields.io/badge/Website-srcore.de-00E8D0?labelColor=020405)](https://www.srcore.de) [![Discord](https://img.shields.io/badge/Discord-sR-5865F2?logo=discord&logoColor=white)](https://discord.com/users/188980350012227584) [![Instagram](https://img.shields.io/badge/Instagram-SRC0R3-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/src0r3/)
+[![Website](https://img.shields.io/badge/Website-srcore.de-FF1744?labelColor=020405)](https://www.srcore.de) [![Discord](https://img.shields.io/badge/Discord-sR-5865F2?logo=discord&logoColor=white)](https://discord.com/users/188980350012227584) [![Instagram](https://img.shields.io/badge/Instagram-SRC0R3-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/src0r3/)
 
 #### 💻 Tech Stack:
 **Fullstack**
