@@ -1,0 +1,37 @@
+name: Generate profile widgets
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: SRC0R3
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
+
+      - name: 3D contributions
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: SRC0R3
+
+      - name: Commit images
+        run: |
+          git config user.name "Shen Rulλng"
+          git config user.email "20324694+SRC0R3@users.noreply.github.com"
+          git add -A dist profile-3d-contrib
+          git commit -m "Update widgets" || exit 0
+          git push
