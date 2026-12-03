@@ -3,7 +3,7 @@
 </div>
 
 #### 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-sR-5865F2?logo=discord&logoColor=white)](https://discord.com/users/188980350012227584) [![Instagram](https://img.shields.io/badge/Instagram-SRC0R3-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/src0r3/)
+[![Website](https://img.shields.io/badge/Website-srcore.de-00E8D0?labelColor=020405)](https://www.srcore.de) [![Discord](https://img.shields.io/badge/Discord-sR-5865F2?logo=discord&logoColor=white)](https://discord.com/users/188980350012227584) [![Instagram](https://img.shields.io/badge/Instagram-SRC0R3-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/src0r3/)
 
 #### 💻 Tech Stack:
 **Fullstack**
@@ -21,11 +21,16 @@
 #### 📁 Repositories
 <table>
   <tr><th nowrap>Repository</th><th>Description</th></tr>
-  <tr><td nowrap><a href="https://github.com/SRC0R3/allglider-class-scripts">AllGlider Class Scripts</a></td><td>Level-adaptive combat class scripts for <a href="https://www.allglider.com/">AllGlider</a> 2.0</td></tr>
-  <tr><td nowrap><a href="https://github.com/SRC0R3/gaming-configs">Gaming Configs</a></td><td>Custom configuration files, keybinds, and optimization tweaks for several PC games I actively play</td></tr>
-  <tr><td nowrap><a href="https://github.com/SRC0R3/web-templates">Web Templates</a></td><td>Some of my Webtemplates, feel free to Download</td></tr>
-  <tr><td nowrap><a href="https://github.com/SRC0R3/windows">Windows Scripts</a></td><td>Windows Script for an easy Life ;-)</td></tr>
-  <tr><td nowrap><a href="https://github.com/SRC0R3/linux">Linux Scripts</a></td><td>Linux Scripts for an easy Life ;-)</td></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/windows">Windows Scripts</a></td><td>PowerShell automation for Windows, e.g. an IONOS dynamic DNS updater with scheduled task setup</td></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/web-templates">Web Templates</a></td><td>HTML, CSS and JavaScript website templates, free to use</td></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/linux">Linux Scripts</a></td><td>Bash scripts for Linux administration and automation (in progress)</td></tr>
+</table>
+
+#### 🎮 Side Projects
+<table>
+  <tr><th nowrap>Repository</th><th>Description</th></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/allglider-class-scripts">AllGlider Class Scripts</a></td><td>Level-adaptive OGScript combat class scripts for <a href="https://www.allglider.com/">AllGlider</a> 2.0</td></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/gaming-configs">Gaming Configs</a></td><td>Game configs, keybinds and performance tweaks for Quake Champions and Sven Co-op</td></tr>
 </table>
 
 <div align="center">
