@@ -1,0 +1,3 @@
+glitch.ttf: Glitch Goblin by GGBotNet, SIL Open Font License 1.1 (https://scripts.sil.org/OFL)
+icons/: Simple Icons (https://simpleicons.org), CC0
+skull.png: SR/CORE logo skull from srcore.de

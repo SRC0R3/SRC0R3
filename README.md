@@ -1,5 +1,7 @@
 <div align="center">
+<img src="logo.svg" width="100%" alt="SR/CORE">
 <img src="hero.svg" width="100%" alt="Shen Rulλng">
+<img src="arsenal.svg" width="100%" alt="Arsenal and target environments">
 </div>
 
 #### 🌐 Socials:
@@ -37,7 +39,7 @@
 
 <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Contributions">
 
-<img src="https://streak-stats.demolab.com?user=SRC0R3&hide_border=true&background=0A0F14&stroke=1F2A35&ring=2DD4BF&fire=22C55E&currStreakLabel=2DD4BF&sideLabels=8B9BAB&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=5B6B7A&card_width=1180" width="100%" alt="Streak">
+<img src="https://streak-stats.demolab.com?user=SRC0R3&hide_border=true&background=020405&stroke=0F2427&ring=00E8D0&fire=FF1744&currStreakLabel=00E8D0&sideLabels=8A9A9E&currStreakNum=F4F5F3&sideNums=F4F5F3&dates=4D5F63&card_width=1180" width="100%" alt="Streak">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg">

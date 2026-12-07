@@ -15,9 +15,9 @@ N = 620                                      # particles
 FONT_BOLD = "/usr/share/fonts/TTF/DejaVuSans-Bold.ttf"
 MONO = "ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace"
 
-BG, BG2 = "#0a0f14", "#0d141b"
-C1, C2, C3 = "#2dd4bf", "#22c55e", "#a3e635"  # teal, green, lime
-TXT, DIM, MUTED = "#e6edf3", "#5b6b7a", "#8b9bab"
+BG, BG2 = "#020405", "#061113"
+C1, C2, C3 = "#00e8d0", "#ff1744", "#ff0068"  # srcore cyan, red, pink
+TXT, DIM, MUTED = "#f4f5f3", "#4d5f63", "#8a9a9e"
 
 # ---------------------------------------------------------------- shapes
 S = 360  # shape canvas
@@ -132,7 +132,7 @@ def particle(i):
 
 groups = {C1: [], C2: [], C3: []}
 for i in range(N):
-    groups[random.choice((C1, C1, C2, C3))].append(particle(i))
+    groups[random.choice((C1, C1, C1, C2, C3))].append(particle(i))
 
 twinkle = {C1: "0.95;0.55;0.95", C2: "0.6;1;0.6", C3: "0.9;0.4;0.9"}
 dots = "".join(
@@ -232,12 +232,12 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewB
 
 <rect x="2" y="2" width="{W - 4}" height="{H - 4}" rx="16" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
 <rect x="2" y="2" width="{W - 4}" height="{H - 4}" rx="16" fill="url(#grid)"/>
-<line x1="2" y1="48" x2="{W - 2}" y2="48" stroke="#1f2a35"/>
+<line x1="2" y1="48" x2="{W - 2}" y2="48" stroke="#0f2427"/>
 <circle cx="26" cy="25" r="6" fill="#ff5f57"/><circle cx="46" cy="25" r="6" fill="#febc2e"/><circle cx="66" cy="25" r="6" fill="#28c840"/>
-<text x="{W / 2}" y="30" font-size="13" fill="{MUTED}" text-anchor="middle">sR@SRC0R3: ~ $ ./whoami --live</text>
+<text x="{W / 2}" y="30" font-size="13" fill="{MUTED}" text-anchor="middle">root@srcore:~$ ./whoami --live</text>
 
 <text x="{PX + 2}" y="{PY - 12}" font-size="10" fill="{DIM}" letter-spacing="3">NODE.MAP</text>
-<rect x="{PX}" y="{PY}" width="{PW}" height="{PH}" fill="#081016" stroke="{C1}" stroke-opacity="0.18"/>
+<rect x="{PX}" y="{PY}" width="{PW}" height="{PH}" fill="#030a0b" stroke="{C1}" stroke-opacity="0.18"/>
 <g stroke="{C1}" stroke-width="2" fill="none">
   <path d="M{PX} {PY + 14}V{PY}H{PX + 14}"/><path d="M{PX + PW - 14} {PY}H{PX + PW}V{PY + 14}"/>
   <path d="M{PX} {PY + PH - 14}V{PY + PH}H{PX + 14}"/><path d="M{PX + PW - 14} {PY + PH}H{PX + PW}V{PY + PH - 14}"/>
@@ -249,13 +249,13 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewB
 {''.join(cap)}
 
 <text x="{IX}" y="104" font-size="15" fill="{C1}" font-weight="700" letter-spacing="2">PROFILE.SYS</text>
-<line x1="{IX + 130}" y1="99" x2="{IR - 90}" y2="99" stroke="#1f2a35"/>
+<line x1="{IX + 130}" y1="99" x2="{IR - 90}" y2="99" stroke="#0f2427"/>
 <circle cx="{IR - 76}" cy="99" r="4" fill="{C2}"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
 <text x="{IR}" y="104" font-size="13" fill="{C2}" font-weight="700" text-anchor="end">ONLINE</text>
 {info}
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="{end_t:.2f}s" dur="0.3s" fill="freeze"/>
   <text x="{IX}" y="{prompt_y}" font-size="{FS}" fill="{MUTED}"><tspan fill="{C2}">$</tspan> cat README.md</text>
-  <rect x="{IX + 15 * CW + 6}" y="{prompt_y - 14}" width="9" height="18" fill="{C1}">
+  <rect x="{IX + 15 * CW + 6}" y="{prompt_y - 14}" width="9" height="18" fill="{C2}">
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
   </rect>
 </g>
