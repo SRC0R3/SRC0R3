@@ -29,6 +29,8 @@
   <tr><th align="left" nowrap>Repository&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th align="left">Description <img src="tools/assets/spacer.png" width="2000" height="1" align="right" alt=""></th></tr>
   <tr><td nowrap><a href="https://github.com/SRC0R3/RedCore">RedCore</a></td><td>Curated red team arsenal: offensive tools and resources for pentesting, mapped to MITRE ATT&amp;CK (German)</td></tr>
   <tr><td nowrap><a href="https://github.com/SRC0R3/BlueCore">BlueCore</a></td><td>Curated blue team arsenal: monitoring, hardening, incident response and forensics, mapped to NIST CSF (German)</td></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/bbot">BBOT</a> <sub>fork</sub></td><td>Recursive internet scanner for recon, OSINT and attack surface management, by Black Lantern Security</td></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/hackingtool">HackingTool</a> <sub>fork</sub></td><td>All-in-one toolkit with 200+ security tools across recon, web, wireless, forensics and more, by Z4nzu</td></tr>
 </table>
 
 ### Side Projects
