@@ -18,12 +18,17 @@
   <tr><td nowrap><b>Infrastructure</b></td><td><img src="tools/assets/badges/linux.svg" alt="Linux" height="28"> <img src="tools/assets/badges/bash.svg" alt="Bash" height="28"> <img src="tools/assets/badges/powershell.svg" alt="PowerShell" height="28"> <img src="tools/assets/badges/docker.svg" alt="Docker" height="28"> <img src="tools/assets/badges/proxmox.svg" alt="Proxmox" height="28"> <img src="tools/assets/badges/vmware.svg" alt="VMware" height="28"> <img src="tools/assets/badges/pfsense.svg" alt="pfSense" height="28"> <img src="tools/assets/badges/nginx.svg" alt="nginx" height="28"> <img src="tools/assets/badges/apache.svg" alt="Apache" height="28"> <img src="tools/assets/badges/cloudflare.svg" alt="Cloudflare" height="28"> <img src="tools/assets/badges/github.svg" alt="GitHub" height="28"></td></tr>
 </table>
 
-### Repositories
+### Current Project
+<table>
+  <tr><th align="left" nowrap>Repository&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th align="left">Description <img src="tools/assets/spacer.png" width="2000" height="1" align="right" alt=""></th></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/allglider-class-scripts">AllGlider Class Scripts</a></td><td>Level-adaptive OGScript combat class scripts for <a href="https://www.allglider.com/">AllGlider</a> 2.0</td></tr>
+</table>
+
+### Cybersecurity
 <table>
   <tr><th align="left" nowrap>Repository&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th align="left">Description <img src="tools/assets/spacer.png" width="2000" height="1" align="right" alt=""></th></tr>
   <tr><td nowrap><a href="https://github.com/SRC0R3/RedCore">RedCore</a></td><td>Curated red team arsenal: offensive tools and resources for pentesting, mapped to MITRE ATT&amp;CK (German)</td></tr>
   <tr><td nowrap><a href="https://github.com/SRC0R3/BlueCore">BlueCore</a></td><td>Curated blue team arsenal: monitoring, hardening, incident response and forensics, mapped to NIST CSF (German)</td></tr>
-  <tr><td nowrap><a href="https://github.com/SRC0R3/allglider-class-scripts">AllGlider Class Scripts</a></td><td>Level-adaptive OGScript combat class scripts for <a href="https://www.allglider.com/">AllGlider</a> 2.0</td></tr>
 </table>
 
 ### Side Projects
