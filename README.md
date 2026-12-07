@@ -23,6 +23,8 @@
 #### 📁 Repositories
 <table>
   <tr><th nowrap>Repository</th><th>Description</th></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/RedCore">🔴 RedCore</a></td><td>Curated red team arsenal: offensive tools and resources for pentesting, mapped to MITRE ATT&amp;CK (German)</td></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/BlueCore">🔵 BlueCore</a></td><td>Curated blue team arsenal: monitoring, hardening, incident response and forensics, mapped to NIST CSF (German)</td></tr>
   <tr><td nowrap><a href="https://github.com/SRC0R3/windows">Windows Scripts</a></td><td>PowerShell automation for Windows, e.g. an IONOS dynamic DNS updater with scheduled task setup</td></tr>
   <tr><td nowrap><a href="https://github.com/SRC0R3/web-templates">Web Templates</a></td><td>HTML, CSS and JavaScript website templates, free to use</td></tr>
   <tr><td nowrap><a href="https://github.com/SRC0R3/linux">Linux Scripts</a></td><td>Bash scripts for Linux administration and automation (in progress)</td></tr>
