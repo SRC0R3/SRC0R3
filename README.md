@@ -4,23 +4,21 @@
 <img src="arsenal.svg?v=2" width="100%" alt="Arsenal and target environments">
 </div>
 
-#### 🌐 Socials:
-[![Website](https://img.shields.io/badge/Website-srcore.de-FF1744?labelColor=020405)](https://www.srcore.de) [![Discord](https://img.shields.io/badge/Discord-sR-5865F2?logo=discord&logoColor=white)](https://discord.com/users/188980350012227584) [![Instagram](https://img.shields.io/badge/Instagram-SRC0R3-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/src0r3/)
+<div align="center">
 
-#### 💻 Tech Stack:
-**Fullstack**
+<a href="https://www.srcore.de"><img src="tools/assets/badges/srcore-de.svg" alt="srcore.de" height="28"></a> <a href="https://discord.com/users/188980350012227584"><img src="tools/assets/badges/discord.svg" alt="Discord" height="28"></a> <a href="https://www.instagram.com/src0r3/"><img src="tools/assets/badges/instagram.svg" alt="Instagram" height="28"></a>
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat&logo=laravel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
+</div>
 
-**Security (Red & Blue Team)**
+### Tech Stack
+<table>
+  <tr><th align="left" nowrap>Area&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th align="left">Tools &amp; Technologies <img src="tools/assets/spacer.png" width="2000" height="1" align="right" alt=""></th></tr>
+  <tr><td nowrap><b>Development</b></td><td><img src="tools/assets/badges/javascript.svg" alt="JavaScript" height="28"> <img src="tools/assets/badges/html5.svg" alt="HTML5" height="28"> <img src="tools/assets/badges/css.svg" alt="CSS" height="28"> <img src="tools/assets/badges/php.svg" alt="PHP" height="28"> <img src="tools/assets/badges/python.svg" alt="Python" height="28"> <img src="tools/assets/badges/node-js.svg" alt="Node.js" height="28"> <img src="tools/assets/badges/laravel.svg" alt="Laravel" height="28"> <img src="tools/assets/badges/bootstrap.svg" alt="Bootstrap" height="28"> <img src="tools/assets/badges/mariadb.svg" alt="MariaDB" height="28"></td></tr>
+  <tr><td nowrap><b>Security</b></td><td><img src="tools/assets/badges/kali-linux.svg" alt="Kali Linux" height="28"> <img src="tools/assets/badges/parrot-os.svg" alt="Parrot OS" height="28"> <img src="tools/assets/badges/metasploit.svg" alt="Metasploit" height="28"> <img src="tools/assets/badges/wireshark.svg" alt="Wireshark" height="28"> <img src="tools/assets/badges/owasp.svg" alt="OWASP" height="28"> <img src="tools/assets/badges/tor.svg" alt="Tor" height="28"> <img src="tools/assets/badges/hack-the-box.svg" alt="Hack The Box" height="28"> <img src="tools/assets/badges/tryhackme.svg" alt="TryHackMe" height="28"></td></tr>
+  <tr><td nowrap><b>Infrastructure</b></td><td><img src="tools/assets/badges/linux.svg" alt="Linux" height="28"> <img src="tools/assets/badges/bash.svg" alt="Bash" height="28"> <img src="tools/assets/badges/powershell.svg" alt="PowerShell" height="28"> <img src="tools/assets/badges/docker.svg" alt="Docker" height="28"> <img src="tools/assets/badges/proxmox.svg" alt="Proxmox" height="28"> <img src="tools/assets/badges/vmware.svg" alt="VMware" height="28"> <img src="tools/assets/badges/pfsense.svg" alt="pfSense" height="28"> <img src="tools/assets/badges/nginx.svg" alt="nginx" height="28"> <img src="tools/assets/badges/apache.svg" alt="Apache" height="28"> <img src="tools/assets/badges/cloudflare.svg" alt="Cloudflare" height="28"> <img src="tools/assets/badges/github.svg" alt="GitHub" height="28"></td></tr>
+</table>
 
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat&logo=kalilinux&logoColor=white) ![Parrot OS](https://img.shields.io/badge/Parrot%20OS-15E0ED?style=flat&logo=parrotsecurity&logoColor=black) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat&logo=metasploit&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat&logo=burpsuite&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white) ![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat&logo=owasp&logoColor=white) ![Tor](https://img.shields.io/badge/Tor-7E4798?style=flat&logo=torproject&logoColor=white) ![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-111927?style=flat&logo=hackthebox&logoColor=9FEF00) ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat&logo=tryhackme&logoColor=white)
-
-**Infrastructure**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Bash](https://img.shields.io/badge/bash-%234EAA25.svg?style=flat&logo=gnubash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat&logo=powershell&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white) ![VMware](https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
-
-#### 📁 Repositories
+### Repositories
 <table>
   <tr><th align="left" nowrap>Repository&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th align="left">Description <img src="tools/assets/spacer.png" width="2000" height="1" align="right" alt=""></th></tr>
   <tr><td nowrap><a href="https://github.com/SRC0R3/RedCore">RedCore</a></td><td>Curated red team arsenal: offensive tools and resources for pentesting, mapped to MITRE ATT&amp;CK (German)</td></tr>
@@ -28,7 +26,7 @@
   <tr><td nowrap><a href="https://github.com/SRC0R3/allglider-class-scripts">AllGlider Class Scripts</a></td><td>Level-adaptive OGScript combat class scripts for <a href="https://www.allglider.com/">AllGlider</a> 2.0</td></tr>
 </table>
 
-#### 🎮 Side Projects
+### Side Projects
 <table>
   <tr><th align="left" nowrap>Repository&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th align="left">Description <img src="tools/assets/spacer.png" width="2000" height="1" align="right" alt=""></th></tr>
   <tr><td nowrap><a href="https://github.com/SRC0R3/web-templates">Web Templates</a></td><td>HTML, CSS, JavaScript and PHP website templates, free to use</td></tr>
