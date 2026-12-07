@@ -15,7 +15,7 @@ MONO = "ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,'Liberation 
 WINDOWS = ("M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 "
            "20.699M10.949 12.6H24V24l-12.901-1.801")
 ORDER = ["kalilinux", "parrotsecurity", "archlinux", "debian", "ubuntu", "windows",
-         "proxmox", "vmware", "docker", "metasploit", "wireshark", "portswigger", "owasp",
+         "proxmox", "vmware", "docker", "metasploit", "wireshark", "pfsense", "owasp",
          "torproject", "hackthebox", "tryhackme", "python", "gnubash", "go", "rust",
          "cplusplus", "c", "nodedotjs"]
 
