@@ -22,18 +22,18 @@
 
 #### 📁 Repositories
 <table>
-  <tr><th nowrap>Repository</th><th>Description</th></tr>
-  <tr><td nowrap><a href="https://github.com/SRC0R3/RedCore">🔴 RedCore</a></td><td>Curated red team arsenal: offensive tools and resources for pentesting, mapped to MITRE ATT&amp;CK (German)</td></tr>
-  <tr><td nowrap><a href="https://github.com/SRC0R3/BlueCore">🔵 BlueCore</a></td><td>Curated blue team arsenal: monitoring, hardening, incident response and forensics, mapped to NIST CSF (German)</td></tr>
-  <tr><td nowrap><a href="https://github.com/SRC0R3/windows">Windows Scripts</a></td><td>PowerShell automation for Windows, e.g. an IONOS dynamic DNS updater with scheduled task setup</td></tr>
-  <tr><td nowrap><a href="https://github.com/SRC0R3/web-templates">Web Templates</a></td><td>HTML, CSS and JavaScript website templates, free to use</td></tr>
-  <tr><td nowrap><a href="https://github.com/SRC0R3/linux">Linux Scripts</a></td><td>Bash scripts for Linux administration and automation (in progress)</td></tr>
+  <tr><th align="left" nowrap>Repository&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th align="left">Description <img src="tools/assets/spacer.png" width="2000" height="1" align="right" alt=""></th></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/RedCore">RedCore</a></td><td>Curated red team arsenal: offensive tools and resources for pentesting, mapped to MITRE ATT&amp;CK (German)</td></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/BlueCore">BlueCore</a></td><td>Curated blue team arsenal: monitoring, hardening, incident response and forensics, mapped to NIST CSF (German)</td></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/allglider-class-scripts">AllGlider Class Scripts</a></td><td>Level-adaptive OGScript combat class scripts for <a href="https://www.allglider.com/">AllGlider</a> 2.0</td></tr>
 </table>
 
 #### 🎮 Side Projects
 <table>
-  <tr><th nowrap>Repository</th><th>Description</th></tr>
-  <tr><td nowrap><a href="https://github.com/SRC0R3/allglider-class-scripts">AllGlider Class Scripts</a></td><td>Level-adaptive OGScript combat class scripts for <a href="https://www.allglider.com/">AllGlider</a> 2.0</td></tr>
+  <tr><th align="left" nowrap>Repository&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th align="left">Description <img src="tools/assets/spacer.png" width="2000" height="1" align="right" alt=""></th></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/web-templates">Web Templates</a></td><td>HTML, CSS, JavaScript and PHP website templates, free to use</td></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/windows">Windows Scripts</a></td><td>PowerShell automation for Windows, e.g. an IONOS dynamic DNS updater with scheduled task setup</td></tr>
+  <tr><td nowrap><a href="https://github.com/SRC0R3/linux">Linux Scripts</a></td><td>Bash scripts for Linux administration and automation (in progress)</td></tr>
   <tr><td nowrap><a href="https://github.com/SRC0R3/gaming-configs">Gaming Configs</a></td><td>Game configs, keybinds and performance tweaks for Quake Champions and Sven Co-op</td></tr>
 </table>
 
