@@ -1,7 +1,7 @@
 <div align="center">
-<img src="logo.svg" width="100%" alt="SR/CORE">
-<img src="hero.svg" width="100%" alt="Shen Rulλng">
-<img src="arsenal.svg" width="100%" alt="Arsenal and target environments">
+<img src="logo.svg?v=2" width="100%" alt="SR/CORE">
+<img src="hero.svg?v=2" width="100%" alt="Shen Rulλng">
+<img src="arsenal.svg?v=2" width="100%" alt="Arsenal and target environments">
 </div>
 
 #### 🌐 Socials:
