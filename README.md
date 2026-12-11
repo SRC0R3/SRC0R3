@@ -21,7 +21,6 @@
 ### Current Project
 <table>
   <tr><th align="left" nowrap>Repository&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th align="left">Description <img src="tools/assets/spacer.png" width="2000" height="1" align="right" alt=""></th></tr>
-  <tr><td nowrap><a href="https://github.com/SRC0R3/allglider-class-scripts">AllGlider Class Scripts</a></td><td>Level-adaptive OGScript combat class scripts for <a href="https://www.allglider.com/">AllGlider</a> 2.0</td></tr>
 </table>
 
 ### Cybersecurity
